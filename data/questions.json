@@ -1,0 +1,43 @@
+{
+  "Environmental": [
+    {
+      "id": "E1",
+      "question": "Does your company have a carbon reduction policy?",
+      "weight": 0.15
+    },
+    {
+      "id": "E2",
+      "question": "Do you measure and report greenhouse gas emissions annually?",
+      "weight": 0.10
+    },
+    {
+      "id": "E3",
+      "question": "Do you use renewable energy in your operations?",
+      "weight": 0.05
+    }
+  ],
+  "Social": [
+    {
+      "id": "S1",
+      "question": "Does your company provide fair wage and diversity policies?",
+      "weight": 0.10
+    },
+    {
+      "id": "S2",
+      "question": "Do you have employee training programs on inclusivity?",
+      "weight": 0.10
+    }
+  ],
+  "Governance": [
+    {
+      "id": "G1",
+      "question": "Is your board independent and diverse?",
+      "weight": 0.15
+    },
+    {
+      "id": "G2",
+      "question": "Do you publish audited ESG reports annually?",
+      "weight": 0.10
+    }
+  ]
+}
